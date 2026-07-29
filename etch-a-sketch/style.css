@@ -12,3 +12,6 @@
     box-sizing: border-box ;
     
 }
+.square[data-hovered="true"] {
+    background-color: black;
+}

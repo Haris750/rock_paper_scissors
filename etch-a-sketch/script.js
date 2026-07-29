@@ -7,6 +7,9 @@ function createdivs(size){
             const div = document.createElement("div");
             div.classList.add("square");
             container.appendChild(div);
+            div.addEventListener("mouseenter", ()=>{
+                div.setAttribute("data-hovered", "true");
+            });
         }
     }
     
